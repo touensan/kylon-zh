@@ -48,3 +48,12 @@ node self-check.cjs
 ## 许可证
 
 原创代码采用 [MIT 许可证](LICENSE)。第三方界面文案、文档和标志的来源及权利说明见 [NOTICE.md](NOTICE.md)。
+
+问题反馈：[wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>微信</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="微信二维码">
+
+</details>
