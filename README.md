@@ -1,7 +1,5 @@
 # Kylon 简体中文扩展
 
-**[夸克网盘离线下载](https://pan.quark.cn/s/b1161e02eaf3)**　下载扩展 ZIP 并解压，再按下方说明加载扩展。 文件夹内附版本和 SHA-256 校验值。
-
 为 `https://app.kylon.io/` 和 `https://docs.kylon.io/` 的原语言菜单增加“简体中文”，沿用网站原有样式。安装后默认启用；选择英语等原生选项即可关闭中文，重新选择“简体中文”即可恢复。
 
 ## 在 Edge 安装
@@ -10,6 +8,8 @@
 2. 打开 `edge://extensions/`，开启“开发人员模式”。
 3. 点击“加载解压缩的扩展”，选择解压目录中的 **`extension` 子目录**，不要选项目根目录。
 4. 刷新 Kylon 应用或文档页，在原语言菜单中选择“简体中文”。应用的语言菜单位于“设置 → 语言”。
+
+如果在中国大陆访问 GitHub 时下载缓慢或连接不稳定，可改用[夸克网盘备用下载](https://pan.quark.cn/s/b1161e02eaf3)。请核对文件名和版本。
 
 更新代码后，在扩展管理页点击此扩展的“重新加载”，然后刷新 Kylon。移除或关闭扩展后刷新页面即可恢复网站界面。加载流程依据 [Microsoft Edge 官方文档](https://learn.microsoft.com/en-us/microsoft-edge/extensions/getting-started/extension-sideloading)。
 
